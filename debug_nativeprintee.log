@@ -1,0 +1,9 @@
+﻿[2026-03-18T03:20:38.552Z] [INFO] RUN_START {"domain":"nativeprintee.com","mode":"canary","limit":100,"sampleUrl":"https://nativeprintee.com/category/2d-t-shirt","fallbackLimit":5,"logLevel":"info"}
+[2026-03-18T03:20:38.553Z] [INFO] BROWSER_INIT {"message":"Starting new Playwright browser instance..."}
+[2026-03-18T03:20:39.355Z] [INFO] DISCOVERY_PHASE {"targetUrl":"https://nativeprintee.com/category/2d-t-shirt"}
+[2026-03-18T03:20:40.405Z] [INFO] DISCOVERY_Scraping_Page {"url":"https://nativeprintee.com/category/2d-t-shirt"}
+[2026-03-18T03:20:42.721Z] [INFO] DISCOVERY_Raw_All_Links {"count":72,"matched":0}
+[2026-03-18T03:20:42.721Z] [INFO] DISCOVERY_Page_Done {"collectedSoFar":0}
+[2026-03-18T03:20:43.788Z] [INFO] DISCOVERY_PHASE_COMPLETE {"urlsFound":0}
+[2026-03-18T03:20:43.788Z] [INFO] RUN_DONE_PROCESSOR {"passed":0,"failed":0,"total":0}
+No products to write to CSV.

@@ -1,0 +1,72 @@
+{
+  "domain": "nativeprintee.com",
+  "version": "v1",
+  "strategies": {
+    "title": [
+      {
+        "type": "css",
+        "selector": "h1[itemprop='name']",
+        "transform": []
+      },
+      {
+        "type": "css",
+        "selector": "h1[data-testid='product-title']",
+        "transform": []
+      }
+    ],
+    "price": [
+      {
+        "type": "css",
+        "selector": "[data-testid='product-price']",
+        "transform": [
+          "cleanCurrencyToInt"
+        ]
+      },
+      {
+        "type": "css",
+        "selector": "span[itemprop='price']",
+        "transform": [
+          "cleanCurrencyToInt"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "type": "css",
+        "selector": "img[itemprop='image']",
+        "transform": [
+          "toAbsoluteUrl",
+          "unique"
+        ]
+      },
+      {
+        "type": "css",
+        "selector": "img[data-testid='product-image']",
+        "transform": [
+          "toAbsoluteUrl",
+          "unique"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "type": "css",
+        "selector": "[data-testid='product-variant']",
+        "transform": []
+      }
+    ]
+  },
+  "selectorPolicy": {
+    "forbidClassLike": [
+      "mt-",
+      "flex",
+      "grid",
+      "px-",
+      "py-"
+    ],
+    "preferAttributes": [
+      "data-",
+      "itemprop"
+    ]
+  }
+}

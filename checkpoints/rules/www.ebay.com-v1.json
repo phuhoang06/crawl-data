@@ -1,0 +1,72 @@
+{
+  "domain": "www.ebay.com",
+  "version": "v1",
+  "strategies": {
+    "title": [
+      {
+        "type": "json_ld",
+        "path": "$.name",
+        "transform": []
+      },
+      {
+        "type": "css",
+        "selector": "h1[itemprop='name']",
+        "transform": []
+      }
+    ],
+    "price": [
+      {
+        "type": "json_ld",
+        "path": "$.offers[0].price",
+        "transform": [
+          "cleanCurrencyToInt"
+        ]
+      },
+      {
+        "type": "css",
+        "selector": "[data-testid='product-price']",
+        "transform": [
+          "cleanCurrencyToInt"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "type": "json_ld",
+        "path": "$.image[*]",
+        "transform": [
+          "toAbsoluteUrl",
+          "unique"
+        ]
+      },
+      {
+        "type": "css",
+        "selector": "img[itemprop='image']",
+        "transform": [
+          "toAbsoluteUrl",
+          "unique"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "type": "json_ld",
+        "path": "$.offers[*]",
+        "transform": []
+      }
+    ]
+  },
+  "selectorPolicy": {
+    "forbidClassLike": [
+      "mt-",
+      "flex",
+      "grid",
+      "px-",
+      "py-"
+    ],
+    "preferAttributes": [
+      "data-",
+      "itemprop"
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+﻿[2026-03-18T03:39:29.277Z] [INFO] RUN_START {"domain":"nativeprintee.com","mode":"canary","limit":100,"sampleUrl":"https://nativeprintee.com/category/2d-t-shirt","fallbackLimit":5,"logLevel":"info"}
+[2026-03-18T03:39:29.278Z] [INFO] BROWSER_INIT {"message":"Starting new Playwright browser instance..."}
+[2026-03-18T03:39:30.164Z] [INFO] DISCOVERY_PHASE {"targetUrl":"https://nativeprintee.com/category/2d-t-shirt"}
+[2026-03-18T03:39:31.146Z] [INFO] DISCOVERY_Scraping_Page {"url":"https://nativeprintee.com/category/2d-t-shirt"}
+[2026-03-18T03:39:37.775Z] [INFO] DISCOVERY_Raw_All_Links {"count":133,"matched":40}
+[2026-03-18T03:39:37.776Z] [INFO] DISCOVERY_Page_Done {"collectedSoFar":20}
+[2026-03-18T03:39:39.346Z] [INFO] DISCOVERY_PHASE_COMPLETE {"urlsFound":20}
+[2026-03-18T03:39:39.806Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","canUseNetwork":true,"usedNetworkPilot":0}
+[2026-03-18T03:39:47.390Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:39:53.263Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:39:59.577Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:00.368Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:02.116Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","hasNetwork":false}
+[2026-03-18T03:40:02.535Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","ms":419,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:40:02.538Z] [INFO] FALLBACK_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","used":0,"limit":5}
+[2026-03-18T03:40:02.661Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0403","ms":22855,"htmlBytes":189534}
+[2026-03-18T03:40:03.334Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","canUseNetwork":true,"usedNetworkPilot":1}
+[2026-03-18T03:40:10.781Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:16.844Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:23.338Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:24.092Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:24.527Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","hasNetwork":false}
+[2026-03-18T03:40:24.685Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","ms":158,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:40:24.685Z] [INFO] FALLBACK_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","used":1,"limit":5}
+[2026-03-18T03:40:24.747Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0402","ms":21413,"htmlBytes":189502}
+[2026-03-18T03:40:25.061Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","canUseNetwork":true,"usedNetworkPilot":2}
+[2026-03-18T03:40:31.173Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:37.137Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:43.402Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:44.175Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:45.276Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","hasNetwork":false}
+[2026-03-18T03:40:45.859Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","ms":582,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:40:45.866Z] [INFO] FALLBACK_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","used":2,"limit":5}
+[2026-03-18T03:40:46.133Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0401","ms":21072,"htmlBytes":189502}
+[2026-03-18T03:40:46.971Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","canUseNetwork":true,"usedNetworkPilot":3}
+[2026-03-18T03:40:53.561Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:40:59.449Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:05.513Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:06.271Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:06.740Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","hasNetwork":false}
+[2026-03-18T03:41:06.882Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","ms":142,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:41:06.882Z] [INFO] FALLBACK_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","used":3,"limit":5}
+[2026-03-18T03:41:06.929Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0400","ms":19958,"htmlBytes":189504}
+[2026-03-18T03:41:07.304Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","canUseNetwork":true,"usedNetworkPilot":4}
+[2026-03-18T03:41:14.113Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:20.339Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:26.587Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:27.356Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:28.286Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","hasNetwork":false}
+[2026-03-18T03:41:29.020Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","ms":739,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:41:29.020Z] [INFO] FALLBACK_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","used":4,"limit":5}
+[2026-03-18T03:41:29.206Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0399","ms":21902,"htmlBytes":189370}
+[2026-03-18T03:41:30.287Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","canUseNetwork":true,"usedNetworkPilot":5}
+[2026-03-18T03:41:36.745Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:43.454Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:49.455Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:50.216Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:41:50.926Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","hasNetwork":false}
+[2026-03-18T03:41:51.075Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","ms":149,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:41:51.076Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0398","ms":20789,"htmlBytes":189526}
+[2026-03-18T03:41:51.468Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","canUseNetwork":true,"usedNetworkPilot":6}
+[2026-03-18T03:41:57.557Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:03.692Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:09.973Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:10.733Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:11.284Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","hasNetwork":false}
+[2026-03-18T03:42:13.321Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","ms":2037,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:42:13.329Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0397","ms":21861,"htmlBytes":189388}
+[2026-03-18T03:42:14.520Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","canUseNetwork":true,"usedNetworkPilot":7}
+[2026-03-18T03:42:21.126Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:27.036Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:33.044Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:33.809Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:34.546Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","hasNetwork":false}
+[2026-03-18T03:42:34.912Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","ms":366,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:42:34.913Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0396","ms":20393,"htmlBytes":189753}
+[2026-03-18T03:42:35.922Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","canUseNetwork":true,"usedNetworkPilot":8}
+[2026-03-18T03:42:42.317Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:48.474Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:54.955Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:55.713Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:42:56.207Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","hasNetwork":false}
+[2026-03-18T03:42:56.468Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","ms":261,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:42:56.469Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0395","ms":20547,"htmlBytes":189438}
+[2026-03-18T03:42:56.902Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","canUseNetwork":true,"usedNetworkPilot":9}
+[2026-03-18T03:43:03.187Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:09.610Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:15.993Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:16.757Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:17.335Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","hasNetwork":false}
+[2026-03-18T03:43:17.626Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","ms":291,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:43:17.627Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0394","ms":20725,"htmlBytes":189452}
+[2026-03-18T03:43:18.276Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","canUseNetwork":true,"usedNetworkPilot":10}
+[2026-03-18T03:43:24.461Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:30.579Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:36.877Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:37.629Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:38.241Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","hasNetwork":false}
+[2026-03-18T03:43:38.414Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","ms":173,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:43:38.414Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0393","ms":20138,"htmlBytes":189618}
+[2026-03-18T03:43:38.823Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","canUseNetwork":true,"usedNetworkPilot":11}
+[2026-03-18T03:43:45.163Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:50.972Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:56.963Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:57.724Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:43:58.277Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","hasNetwork":false}
+[2026-03-18T03:43:58.386Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","ms":109,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:43:58.386Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0392","ms":19563,"htmlBytes":189536}
+[2026-03-18T03:43:59.011Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","canUseNetwork":true,"usedNetworkPilot":12}
+[2026-03-18T03:44:04.953Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:10.892Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:17.394Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:18.154Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:18.667Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","hasNetwork":false}
+[2026-03-18T03:44:18.928Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","ms":262,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:44:18.928Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0391","ms":19917,"htmlBytes":189286}
+[2026-03-18T03:44:19.415Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","canUseNetwork":true,"usedNetworkPilot":13}
+[2026-03-18T03:44:25.747Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:31.646Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:38.045Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:38.830Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:39.418Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","hasNetwork":false}
+[2026-03-18T03:44:39.790Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","ms":372,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:44:39.790Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0390","ms":20375,"htmlBytes":189392}
+[2026-03-18T03:44:40.435Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","canUseNetwork":true,"usedNetworkPilot":14}
+[2026-03-18T03:44:46.416Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:52.247Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:58.230Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:58.986Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:44:59.452Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","hasNetwork":false}
+[2026-03-18T03:44:59.657Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","ms":206,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:44:59.658Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0389","ms":19223,"htmlBytes":189472}
+[2026-03-18T03:45:00.228Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","canUseNetwork":true,"usedNetworkPilot":15}
+[2026-03-18T03:45:06.133Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:13.437Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:19.663Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:20.426Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:21.013Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","hasNetwork":false}
+[2026-03-18T03:45:21.341Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","ms":329,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:45:21.344Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0388","ms":21116,"htmlBytes":189540}
+[2026-03-18T03:45:21.996Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","canUseNetwork":true,"usedNetworkPilot":16}
+[2026-03-18T03:45:27.965Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:33.973Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:41.728Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:42.498Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:43.363Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","hasNetwork":false}
+[2026-03-18T03:45:43.858Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","ms":495,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:45:43.859Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0387","ms":21863,"htmlBytes":189459}
+[2026-03-18T03:45:44.678Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","canUseNetwork":true,"usedNetworkPilot":17}
+[2026-03-18T03:45:51.270Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:45:57.290Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:03.251Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:04.010Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:04.454Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","hasNetwork":false}
+[2026-03-18T03:46:04.631Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","ms":177,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:46:04.632Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0386","ms":19954,"htmlBytes":189414}
+[2026-03-18T03:46:05.877Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","canUseNetwork":true,"usedNetworkPilot":18}
+[2026-03-18T03:46:12.115Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:18.329Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:24.338Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:25.101Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:26.217Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","hasNetwork":false}
+[2026-03-18T03:46:26.742Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","ms":526,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:46:26.745Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0385","ms":20868,"htmlBytes":217545}
+[2026-03-18T03:46:28.289Z] [INFO] FETCH_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","canUseNetwork":true,"usedNetworkPilot":19}
+[2026-03-18T03:46:34.919Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","attempt":1,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:41.228Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","attempt":2,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:47.306Z] [WARN] NETWORK_FAIL {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","attempt":3,"reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:48.066Z] [WARN] NETWORK_GIVE_UP {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","reason":"NO_PRODUCT_SHAPED_JSON_FOUND"}
+[2026-03-18T03:46:48.586Z] [INFO] PARSE_START {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","hasNetwork":false}
+[2026-03-18T03:46:48.761Z] [WARN] PARSE_FAIL_RULE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","ms":176,"errors":["title: Invalid input: expected string, received undefined","price: Invalid input: expected number, received undefined","images: Invalid input: expected array, received undefined"]}
+[2026-03-18T03:46:48.761Z] [INFO] FETCH_DONE {"domain":"nativeprintee.com","url":"https://nativeprintee.com/campaign/native0384","ms":20472,"htmlBytes":189393}
+[2026-03-18T03:46:48.871Z] [INFO] RUN_DONE_PROCESSOR {"passed":0,"failed":20,"total":20}
+No products to write to CSV.

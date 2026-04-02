@@ -1,0 +1,7 @@
+﻿Testing SessionCrawler on jerseyloco.com...
+[2026-03-20T03:24:20.362Z] [INFO] SESSION_CRAWLER_BOOTSTRAP {"url":"https://jerseyloco.com/product-category/2026-world-cup/"}
+[2026-03-20T03:24:21.600Z] [INFO] SESSION_CRAWLER_START {"url":"https://jerseyloco.com/product-category/2026-world-cup/"}
+[2026-03-20T03:24:56.678Z] [ERROR] SESSION_CRAWLER_ERROR {"url":"https://jerseyloco.com/product-category/2026-world-cup/","message":"elementHandle.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.\nCall log:\n  - attempting scroll into view action\n    2 ├ù waiting for element to be stable\n      - element is not visible\n    - retrying scroll into view action\n    - waiting 20ms\n    2 ├ù waiting for element to be stable\n      - element is not visible\n    - retrying scroll into view action\n      - waiting 100ms\n    55 ├ù waiting for element to be stable\n       - element is not visible\n     - retrying scroll into view action\n       - waiting 500ms\n"}
+=== RESULT ===
+URLs found: 0
+
